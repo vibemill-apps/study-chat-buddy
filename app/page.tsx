@@ -96,7 +96,7 @@ export default function Home() {
   return (
     <div className="flex flex-col h-screen bg-white">
       {/* Header */}
-      <header className="flex-shrink-0 flex items-center gap-3 px-5 py-4 border-b border-gray-200 bg-indigo-50">
+      <header className="flex-shrink-0 flex items-center gap-2 px-5 py-4 border-b border-gray-200 bg-indigo-50">
         <div className="w-10 h-10 rounded-full bg-indigo-500 flex items-center justify-center text-white font-bold text-lg">
           S
         </div>
